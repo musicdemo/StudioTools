@@ -2,6 +2,15 @@
 
 The newest version is first.
 
+## 1.5.0 (2026-12-12)
+
+- **Export to Logic Pro:** a new File menu item. FirstPass writes the stems and a Final Cut Pro XML file that Logic opens as a new project: a folder stack per bus, in console order, with the tracks inside in order, the audio lined up, and muted tracks as muted regions. **Open in Logic Pro** at the end does it in one click. (Logic's import doesn't take levels, pans or colours, so those are in the notes.)
+- **Mix notes with every export:** a page you can open in any browser or print, with every track's settings (trim, polarity, alignment, filters, gate, EQ, compressor, level, pan and sends) and the reason FirstPass chose each one, plus the busses, reverbs and master. Settings you changed by hand are marked. Useful for learning, or as a starting point in any DAW.
+- **Exports go where you choose:** REAPER, Pro Tools and Logic exports each ask where to save, starting in the song's project folder, and each is one self-contained folder you can zip and send. A REAPER export now has its own copy of the stems (taking no extra space on the same drive).
+- **Buttons when an export finishes:** Open in REAPER or Open in Logic Pro, Show in Finder, and Open Mix Notes. REAPER no longer opens by itself.
+
+[Download](https://github.com/musicdemo/StudioTools/releases/download/firstpass-v1.5.0/FirstPass-1.5.0.dmg)
+
 ## 1.4.0 (2026-10-28)
 
 - **Choose what to export:** Export to REAPER and Export to Pro Tools now open a window where you pick what's included. Track order, folders and colours always come along. **Sounds like FirstPass** and **Organised stems only** set everything at once, and FirstPass remembers your choices for each.
