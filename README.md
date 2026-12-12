@@ -31,8 +31,8 @@ with a tempo map, the song's sections, its chords, and optionally a REAPER proje
 
 **A reference mix from a folder of stems, in minutes.** FirstPass works out what each
 track is, prepares it (polarity, gating, filtering, EQ, compression, level, pan) and gives
-you a balanced mix on a virtual console you can adjust, bounce, or open in REAPER or
-Pro Tools.
+you a balanced mix on a virtual console you can adjust, bounce, or open in REAPER, Pro Tools
+or Logic Pro, with notes explaining every setting.
 
 [Guide](firstpass/) · [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=firstpass&expanded=true) · [What's new](firstpass/CHANGELOG.md)
 
