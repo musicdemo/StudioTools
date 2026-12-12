@@ -22,7 +22,7 @@ FirstPass does that part. Point it at a folder of stems and it:
   target, and a limiter.
 
 Then adjust anything on the console, compare it with a reference mix, **bounce** it, or
-carry on in **REAPER** or **Pro Tools**.
+carry on in **REAPER**, **Pro Tools** or **Logic Pro**, with mix notes that explain every setting.
 
 [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=firstpass&expanded=true) ·
 [What's new](CHANGELOG.md)
@@ -43,6 +43,7 @@ never uploaded anywhere.
 - [Exporting](#exporting)
 - [Exporting to REAPER](#exporting-to-reaper)
 - [Exporting to Pro Tools](#exporting-to-pro-tools)
+- [Exporting to Logic Pro](#exporting-to-logic-pro)
 - [Settings](#settings)
 - [Tips and troubleshooting](#tips-and-troubleshooting)
 - [Video tutorials](#video-tutorials)
@@ -137,8 +138,9 @@ the session.
 | `<song>.firstpass` | every decision and setting, so the console reopens exactly as you left it |
 | `Media/` | copies of the stems (the originals are never changed) |
 | `Bounces/` | your bounces and their mix sheets |
-| `<song> - FirstPass.RPP` | the REAPER project, if you exported one |
-| `<song> - FirstPass/` | the Pro Tools session, if you exported one |
+| `<song> - FirstPass REAPER/` | a REAPER export, if you made one (exports go here unless you choose another place) |
+| `<song> - FirstPass/` | a Pro Tools session |
+| `<song> - FirstPass Logic/` | a Logic Pro export |
 
 **File › Open Project…** (⌘O) and **Open Recent** carry on where you left off; double-clicking
 a `.firstpass` file in Finder opens it too. **Save As…** copies the project to a new folder.
@@ -146,15 +148,31 @@ FirstPass asks before closing a session with unsaved changes.
 
 ## Exporting
 
-Both exports open a window where you choose what's included. Track order, folders and colours
-always come along. **Sounds like FirstPass** ticks everything; **Organised stems only** keeps
-just the alignment, the reference and the tempo. FirstPass remembers your choices for each DAW.
-**Polarity and time alignment** is marked *recommended*: it keeps related microphones in phase.
+Every export works the same way:
+
+1. **Choose what's included.** Track order and folders always come along. **Sounds like
+   FirstPass** ticks everything; **Organised stems only** keeps just the alignment, the
+   reference and the tempo. **Polarity and time alignment** is marked *recommended*: it keeps
+   related microphones in phase. FirstPass remembers your choices for each DAW.
+2. **Choose where it goes.** The Save dialog starts in the song's project folder with a
+   suggested name. Each export is **one folder you can zip and send**: everything it needs is
+   inside. An existing export is never replaced; choose a new name.
+3. **When it's done:** **Open in REAPER** or **Open in Logic Pro**, **Show in Finder**, and
+   **Open Mix Notes**.
+
+### Mix notes
+
+Every export includes **`<song> - FirstPass mix notes.html`**, a page you can open in any
+browser or print. For every track it lists the input trim, polarity and alignment, filters,
+gate, EQ, compressor, level, pan and reverb sends, with **the reason FirstPass chose each
+one**; then the busses, reverbs and master. Settings you changed by hand are marked. Read it to
+learn why a mix came out the way it did, or use it as a starting point in any DAW.
 
 ## Exporting to REAPER
 
 **File › Export to REAPER…** (⌘E), or the **REAPER** button, saves the mix as a REAPER project
-in the song's project folder and opens it in REAPER. Everything is ticked by default:
+in a folder with its own **Media** folder of stems (on the same drive these copies take no
+extra space). **Open in REAPER** opens it. Everything is ticked by default:
 
 - **Polarity and time alignment**: REAPER's polarity buttons and the items' start offsets.
 - **Faders and pans**, and **mutes**, on REAPER's own controls, so automation works as usual.
@@ -177,8 +195,9 @@ elsewhere. REAPER 7.45 or later is recommended.
 
 **File › Export to Pro Tools…** (⇧⌘E) builds the session in Pro Tools itself. It needs
 **Pro Tools 2025.10 or later**, running, with no session open; FirstPass offers to open it.
-The session goes in the song's project folder, with a **folder per bus**, its tracks inside
-in console order, coloured by bus. The audio is 32-bit float, so nothing clips.
+Pro Tools creates the session where you choose, with a **folder per bus**, its tracks inside
+in console order, coloured by bus. The audio is 32-bit float, so nothing clips. The session
+opens in Pro Tools as it's built.
 
 By default you get clean, aligned stems:
 
@@ -205,8 +224,28 @@ Some things Pro Tools doesn't yet let another app set:
 - **routing:** the folders organise the tracks, but every track plays straight to the main
   output.
 
-Exporting the same song again makes a new numbered session beside the old one. **Pro Tools
-Intro** allows only 8 audio tracks, so most songs need Pro Tools Artist or Studio.
+**Pro Tools Intro** allows only 8 audio tracks, so most songs need Pro Tools Artist or Studio.
+
+## Exporting to Logic Pro
+
+**File › Export to Logic Pro…** writes the stems and a Final Cut Pro XML file that Logic turns
+into a project. **Open in Logic Pro** opens it as a new Logic project, whether Logic is running
+or not (Logic first closes the project it has open, asking to save any changes). Or, in Logic,
+**File › Import › Final Cut Pro XML…** brings it into the project that's open.
+
+The choices are the same as for Pro Tools: aligned, trimmed stems by default, with filters,
+gates, EQ, compression and the reverb returns optionally printed into the audio, plus the
+FIRSTPASS MIX and the reference. In Logic you get:
+
+- a **folder stack per bus**, numbered in console order (1 DRUMS, 2 PERC…), with its tracks
+  inside, numbered in order (01 Kick In, 02 Kick Out…);
+- the printed reverbs and the comparison tracks in stacks of their own;
+- every region lined up at the start, and muted tracks as muted regions.
+
+Logic's import doesn't take **levels, pans, colours or the tempo**: the tracks start at unity
+and centred. The console's faders and pans are in **`FirstPass levels.txt`** and the mix notes;
+set the tempo yourself (the audio stays where it is). To make a stack a real bus, select it and
+choose **Track › Convert Folder Stack to Summing Stack**.
 
 ## Settings
 
