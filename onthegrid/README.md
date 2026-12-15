@@ -19,6 +19,9 @@ OnTheGrid does that part. Drop in the rough recording and it:
 - and **renders the song and every stem onto a whole-number tempo**, with two bars of
   lead-in before the first downbeat.
 
+Already recorded the parts separately (an isolated vocal and guitar, say)? Drop the stems
+in together: OnTheGrid skips the splitting and puts them on the grid as a group.
+
 Drop the files into your DAW at zero and they're on the grid.
 
 [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=onthegrid&expanded=true) ·
@@ -32,6 +35,7 @@ Drop the files into your DAW at zero and they're on the grid.
 
 - [Installing](#installing)
 - [Quick start](#quick-start)
+- [Stems you recorded separately](#stems-you-recorded-separately)
 - [Saving and opening songs](#saving-and-opening-songs)
 - [Checking and fixing the timing](#checking-and-fixing-the-timing)
 - [Tempo](#tempo)
@@ -60,15 +64,36 @@ what's new and download it.
 
 ## Quick start
 
-1. **Drop a song** onto the window, or click **Choose a Song…**. WAV or MP3; a rough phone
-   recording works, so do rehearsals and live takes.
+1. **Drop a song** onto the window, or click **Choose Files…**. WAV, AIFF, FLAC or MP3; a
+   rough phone recording works, so do rehearsals and live takes. (Have the parts as
+   separate stems already? See [below](#stems-you-recorded-separately).)
 2. OnTheGrid splits it, finds the beat and finds the chords, in about half a minute.
 3. **Listen** with the click on (the metronome button). The high click should land on the
    one of every bar. Anything worth a closer listen is listed under **Worth a listen**.
 4. Mark the song's sections and fix any chord or bar line you want to (all optional).
-5. Click **Render**. The files go to `Music/OnTheGrid/<Song> (<tempo> BPM, <meter>)`, and
-   **Show in Finder** takes you there.
+5. Click **Render**, then **Render…**, and choose a folder. The song gets its own folder
+   in it, `<Song> (<tempo> BPM, <meter>)`, and **Show in Finder** takes you there.
 6. To come back to the song later, **File ▸ Save** it.
+
+## Stems you recorded separately
+
+If the parts were recorded on their own tracks (an isolated vocal and guitar, a band
+tracked with each instrument apart) but not to a click, there's nothing to split: drop
+all the files onto the window together, or drop the folder they're in. In **Choose
+Files…**, ⌘-click to choose more than one.
+
+- Each file is a stem under its own name, with what the names share left off
+  (`Gtr - demo.wav` and `Vox - demo.wav` become **Gtr** and **Vox**). The song is named
+  after the folder.
+- The files should all start at the same moment, the way your DAW exports them.
+- They're all put on the grid together, with exactly the same timing, so they stay
+  lined up with each other.
+- One file on its own is treated as a recording to split, as usual.
+
+**BEAT FROM** (next to METER) chooses which stems the beat is found in. At first it's the
+instruments: a vocal sung loosely around the beat would pull the bar lines toward the
+singing. Pick a single stem, or all of them, if another choice works better for the song;
+it takes a few seconds. The choice is saved with the song.
 
 ## Saving and opening songs
 
@@ -113,6 +138,8 @@ the arrow keys move a bar at a time.
   listen for stretching artifacts.
 - The menu next to the tempo counts the beats **as found** (–), in **half time** (½×) or in
   **double time** (2×), for songs that feel twice as slow or fast as the beat it found.
+- **METER** sets the beats per bar: 2/4, 3/4, 4/4 or 6/4. OnTheGrid picks one itself; a
+  song with a 6/8 feel (two groups of three) comes out in 6/4.
 
 ## Song sections
 
@@ -148,14 +175,17 @@ Click **Render** and choose:
   time signatures set, the sections as colored regions and the chords as markers.
 - **Chord names in DAW markers**: letters (G, C/E) or numbers (1, 4/6).
 
+Then click **Render…** and choose the folder to put the song in; it starts where the last
+song went (`Music/OnTheGrid` the first time). These choices are remembered for the next song.
+
 ## What you get
 
-In `Music/OnTheGrid/<Song> (<tempo> BPM, <meter>)/`:
+In `<the folder you chose>/<Song> (<tempo> BPM, <meter>)/`:
 
 | File | What it is |
 |---|---|
 | `<Song> - full mix.wav` | the whole song on the grid |
-| `<Song> - vocals.wav`, `- guitar.wav`, … | each stem with real content, on the grid, sample-aligned with the full mix |
+| `<Song> - vocals.wav`, `- guitar.wav`, … | each stem with real content (or each of your own stems, by its name), on the grid, sample-aligned with the full mix |
 | `<Song> - tempo map.mid` | the tempo, any odd bars' time signatures, and section markers: import it to set your DAW's grid |
 | `<Song> - chords.mid` | the chords as block chords on one MIDI track: a scratch keys part |
 | `<Song> - song.json` | every bar, its section and chords, for importing into other tools |
@@ -177,6 +207,8 @@ lead-in, so they stack in your DAW and you can comp between them.
   and choose **The one is here**; the bars after it follow.
 - **The song feels twice as fast or slow as the tempo shown:** pick ½× or 2× next to the
   tempo.
+- **Your own stems give odd bar lines:** try another choice under **BEAT FROM**; the
+  steadiest instrument usually works best.
 - **Very free endings** (a big ritardando, a long final chord) can't be put on a grid and
   may need a stretch marker or two by hand in your DAW.
 - **Stretching artifacts** grow with the amount of stretch: a few percent is inaudible; a

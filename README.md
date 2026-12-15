@@ -15,9 +15,11 @@ your Mac: nothing you open in them is uploaded anywhere. OnTheGrid needs Apple s
 ### [OnTheGrid](onthegrid/)
 
 **Put a song recorded without a click onto a steady tempo.** Drop in a rough recording
-(voice and guitar or piano, a rehearsal, a live take; WAV or MP3) and get back the song
+(voice and guitar or piano, a rehearsal, a live take; WAV, AIFF, FLAC or MP3) and get back the song
 and its stems on a whole-number tempo, ready to drop into your DAW at zero and build on:
 with a tempo map, the song's sections, its chords, and optionally a REAPER project.
+Already have the parts as separate stems? Drop them in together and they go on the grid
+as a group.
 
 [Guide](onthegrid/) · [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=onthegrid&expanded=true) · [What's new](onthegrid/CHANGELOG.md)
 
