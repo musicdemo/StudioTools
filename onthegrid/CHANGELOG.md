@@ -2,6 +2,17 @@
 
 The newest version is first.
 
+## 0.3.0 (2026-12-15)
+
+- **Stems you recorded separately:** if you already have the parts on their own tracks (say an isolated vocal and guitar, recorded without a click), drop the files together, or the folder they're in, or choose them all in **Choose Files…**. OnTheGrid skips splitting and puts them on the grid together, each under its own name.
+- **Beat from:** for those stems, OnTheGrid finds the beat in the instruments, since a loose vocal can pull it around. The new **BEAT FROM** menu lets you pick any stem, or all of them, instead.
+- **6/4 songs:** songs with a 6/8 feel (two groups of three) are now found in 6/4 on their own, instead of in 3/4 with every other bar line guessed.
+- **Choose where it goes:** **Render…** asks which folder to put the song in, starting where the last one went.
+- Your render choices (the REAPER project and how chords are named) are now remembered after you quit.
+- A clearer start screen.
+
+[Download](https://github.com/musicdemo/StudioTools/releases/download/onthegrid-v0.3.0/OnTheGrid-0.3.0.dmg)
+
 ## 0.2.0 (2026-10-22)
 
 - **Save your work:** File ▸ Save keeps a song, its stems and all your changes (bar lines, tempo, sections, chords) in one `.otg` file, whether or not you've rendered it. Open it again later from File ▸ Open, Open Recent, or by double-clicking it: it opens instantly, just as you left it.
