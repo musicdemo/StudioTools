@@ -52,7 +52,7 @@ chords, click in up strums, down strums and mutes, and hear it straight away wit
 guitar sound. Set the rake, swing and feel, follow your DAW's tempo, then drag the part onto a
 track as MIDI.
 
-[Guide](strumgrid/) · [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=strumgrid&expanded=true) · [What's new](strumgrid/CHANGELOG.md)
+[Guide](strumgrid/) · [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=strum&expanded=true) · [What's new](strumgrid/CHANGELOG.md)
 
 <br clear="left">
 

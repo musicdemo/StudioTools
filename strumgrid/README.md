@@ -11,7 +11,7 @@ like it, drag it onto a track as MIDI.
 
 ![The Strum Grid window: two bars of strums under G and C chords](window.png)
 
-[Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=strumgrid&expanded=true) ·
+[Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=strum&expanded=true) ·
 [What's new](CHANGELOG.md)
 
 **Needs** a Mac with Apple silicon or Intel, macOS 11 or later, and a DAW that loads VST3
@@ -36,7 +36,7 @@ instruments. It is made and tested with REAPER.
 ## Installing
 
 1. Download `StrumGrid-<version>.dmg` from the
-   [latest release](https://github.com/musicdemo/StudioTools/releases?q=strumgrid&expanded=true),
+   [latest release](https://github.com/musicdemo/StudioTools/releases?q=strum&expanded=true),
    and quit your DAW.
 2. Open it and double-click the **Plug-Ins** folder inside. If there is no folder named **VST3**
    in there, make one.
