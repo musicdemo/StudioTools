@@ -4,9 +4,10 @@ Free Mac tools for recording and producing music, made in a working studio to ta
 the slow, fiddly steps out of getting a song from a rough recording to a finished
 production.
 
-Each tool is a stand-alone Mac app, signed and notarized by Apple, and runs entirely on
-your Mac: nothing you open in them is uploaded anywhere. OnTheGrid needs Apple silicon
-(M1 or later); FirstPass runs on Apple silicon and Intel Macs.
+OnTheGrid and FirstPass are stand-alone Mac apps; Strum Grid is a VST3 plugin you play inside
+your DAW. All are signed and notarized by Apple, and run entirely on your Mac: nothing you
+open in them is uploaded anywhere. OnTheGrid needs Apple silicon (M1 or later); FirstPass and
+Strum Grid run on Apple silicon and Intel Macs.
 
 ---
 
@@ -42,7 +43,25 @@ or Logic Pro, with notes explaining every setting.
 
 ---
 
-### Installing any of the tools
+<img src="assets/strumgrid-icon.png" width="72" align="left" alt="">
+
+### [Strum Grid](strumgrid/)
+
+**Rhythm guitar parts, strum by strum.** A VST3 instrument with a 16th-note grid: type the
+chords, click in up strums, down strums and mutes, and hear it straight away with the built-in
+guitar sound. Set the rake, swing and feel, follow your DAW's tempo, then drag the part onto a
+track as MIDI.
+
+[Guide](strumgrid/) · [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=strumgrid&expanded=true) · [What's new](strumgrid/CHANGELOG.md)
+
+<br clear="left">
+
+---
+
+### Installing the apps
+
+For OnTheGrid and FirstPass (Strum Grid is a plugin: see
+[its guide](strumgrid/#installing)):
 
 1. Download the `.dmg` from the tool's latest release.
 2. Open it and drag the app onto **Applications** (choose **Replace** when updating).
