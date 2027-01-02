@@ -49,8 +49,8 @@ or Logic Pro, with notes explaining every setting.
 
 **Rhythm guitar parts, strum by strum.** A VST3 instrument with a 16th-note grid: type the
 chords, click in up strums, down strums and mutes, and hear it straight away with the built-in
-guitar sound. Set the rake, swing and feel, follow your DAW's tempo, then drag the part onto a
-track as MIDI.
+guitar sound. Add a capo, choose where on the neck to play, set the feel, follow your DAW's tempo,
+then drag the part onto a track as MIDI.
 
 [Guide](strumgrid/) · [Download the latest version](https://github.com/musicdemo/StudioTools/releases?q=strum&expanded=true) · [What's new](strumgrid/CHANGELOG.md)
 

@@ -25,6 +25,7 @@ instruments. It is made and tested with REAPER.
 - [Quick start](#quick-start)
 - [Strums, mutes and stops](#strums-mutes-and-stops)
 - [Chords](#chords)
+- [Capo and neck position](#capo-and-neck-position)
 - [Feel](#feel)
 - [Playing with your DAW](#playing-with-your-daw)
 - [Dragging the part onto a track](#dragging-the-part-onto-a-track)
@@ -64,10 +65,12 @@ Each slot is a 16th note, counted along the bottom: **1 e & a**. Point at one fo
 | **■** | stop: silences the strings |
 | **□** | empty: whatever is ringing keeps ringing |
 
+A string rings until it is struck again, the chord changes, or a mute or stop.
+
 **Right-click a strum** to accent it. Keep right-clicking to arpeggiate it, one string per 16th,
 then one per 8th, and back to a normal strum.
 
-**Bars** sets one to four bars, and **Time** the time signature: 2/4 to 6/4, 6/8, 9/8 or 12/8.
+**Bars** sets one to eight bars, and **Time** the time signature: 2/4 to 6/4, 6/8, 9/8 or 12/8.
 **⌘Z** undoes changes to the grid.
 
 ## Chords
@@ -79,15 +82,35 @@ Major and minor chords, power chords (`5`), `6`, `m6`, `7`, `m7`, `maj7`, `9`, `
 `13`, `sus2`, `sus4`, `7sus4`, `7b9`, `7#9`, `dim`, `dim7`, `m7b5` and `aug` all work, with any bass note
 after a slash.
 
-**Neck position** chooses where the chords are played: the lowest position, or with the root on
-the low E or the A string.
+Strum Grid plays open shapes wherever it can, and mutes strings rather than using a barre. The few chords
+that still need one, all with a bass note after a slash, say **barre** in yellow. Point at a chord's name to see its frets, from
+the low string to the high one.
+
+Just before a chord change, the fretted strings stop one after another, as a player's fingers lift. Open
+strings, and any string held at the same fret in both chords, ring across.
+
+## Capo and neck position
+
+**Capo** puts a capo on any fret up to 9. Keep typing the chords you hear: Strum Grid works out the
+shapes and shows each one beside its chord. With the capo on 3, `Bb` is played as a G shape and `Eb` as
+a C shape.
+
+**Neck position** plays the same chords in a different part of the neck:
+
+- **Lowest:** open chords near the nut, or near the capo.
+- **Middle:** around frets 5 to 8.
+- **Highest:** around frets 9 to 13.
+
+For a second guitar part, try the same chords on **Lowest** on one track and **Highest** on another.
 
 ## Feel
 
 - **Rake:** how long the pick takes to cross the strings, from 4 ms (tight) to 90 ms (loose).
 - **Swing:** delays the offbeats, up to a full triplet feel. Choose whether the **8ths** or the
   **16ths** swing. In 6/8, 9/8 and 12/8 it's always the 16ths.
-- **Humanize:** small differences in timing, loudness and rake. They change each time round.
+- **Humanize:** small differences in timing, loudness, rake and how the strings stop. They change each time round.
+- **Strings:** which strings get the most energy, from **Low** to **High**. Double-click the slider for
+  an even strum.
 - **Upstrokes hit top 4 strings:** up strums catch only the higher strings, as they usually do.
 
 ## Playing with your DAW
@@ -100,6 +123,7 @@ Sync off, the play button plays the pattern at the tempo you type.
 Drag the **MIDI** tile onto a track, and put Strum Grid on the same track to hear it. Turn
 **Sync** off, or you'll hear the grid and the MIDI together.
 
+- The MIDI is named after the pattern, or after its chords if the pattern has no name.
 - The feel you set is written into the notes. To change it later, adjust the grid and drag again.
 - **Mutes are very soft notes**, with a velocity of 24 or less. Strum Grid plays any note that soft
   as a mute, so you can turn notes into mutes in your DAW's MIDI editor.
@@ -120,4 +144,6 @@ to use them on another Mac.
 - **The part plays twice, or sounds thick:** Sync is on while the dragged MIDI plays. Turn it off.
 - **Moving a feel slider does nothing:** the track is playing MIDI you dragged earlier. Drag the
   part again.
+- **A pattern from version 1.0.0 sounds different:** chords now use open shapes instead of barres. Try
+  another neck position, then save the pattern again.
 - **To remove it,** delete **Strum Grid.vst3** from the VST3 folder.
